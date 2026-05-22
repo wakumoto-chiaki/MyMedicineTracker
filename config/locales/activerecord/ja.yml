@@ -1,0 +1,18 @@
+ja:
+  activerecord:
+    models: #この下には モデル名 とその 日本語名 を書きます
+      user: ユーザー
+    attributes: #この下には 各モデルの属性（カラム名） とその 日本語名 を書きます
+      user:
+        email: メールアドレス
+        password: パスワード
+        password_confirmation: パスワード確認
+        first_name: 名
+        last_name: 姓
+  
+
+
+
+
+  #このファイルは例えばユーザー登録フォームで「メールアドレスが空です」といったエラーメッセージを表示する際に、この翻訳ファイルが使われます。
+

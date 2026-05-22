@@ -1,0 +1,13 @@
+body {
+  background-color: lightblue;
+}
+.top-inner-text {
+  text-align: center;
+}
+.top-login-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  gap: 10px;
+}

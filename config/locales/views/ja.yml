@@ -1,0 +1,24 @@
+ja:
+  defaults:
+    login: ログイン
+    register: 登録する
+    logout: ログアウト
+    flash_message:
+      require_login: "ログインしてください"
+  flash_messages:
+    created: "%{item}を作成しました"
+    updated: "%{item}を更新しました"
+    deleted: "%{item}を削除しました"
+  user_sessions:
+    create:
+      notice: "ログインに成功しました"
+      alert: "ログインに失敗しました"
+    destroy:
+      notice: "ログアウトしました"
+  users_controller:
+    create:
+      notice: "新規登録に成功しました"
+      alert: "新規登録に失敗しました"
+
+
+#このファイルはビュー（画面）に表示されるメッセージ を書きます

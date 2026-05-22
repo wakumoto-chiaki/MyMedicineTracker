@@ -1,0 +1,18 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">お薬管理アプリ</a>
+
+    <div class="navbar-nav">
+      <% if current_user.present? %>
+        <span class="nav-link"><%= current_user.last_name %> <%= current_user.first_name %></span>
+        <%= link_to "お薬一覧", medicines_path, class: "nav-link" %>
+        <%= link_to "ログアウト", logout_path, data: { turbo_method: :delete }, class: 'btn btn-outline-primary me-2' %>
+      <% else %>
+        <%= link_to "ログイン", login_path, class: 'btn btn-outline-primary me-2' %>
+      <% end %>
+    </div>
+  </div>
+</nav>
+
+
+<%# メモの「ヘッダービュー表示コードの意味」にコード一行づつの意味書いてる%>

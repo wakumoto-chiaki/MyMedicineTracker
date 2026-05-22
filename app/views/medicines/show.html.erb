@@ -1,0 +1,17 @@
+<div class="row">
+  <div class="col-6 mx-auto">
+    <div class="card text-center">
+      <div class="card-body">
+        <% if @medicine.present? %>
+          <p>お薬の名前: <%= @medicine.medicine_name %></p>
+          <p>用量: <%= @medicine.dosage %></p>
+          <p>服薬時間: <%= @medicine.dosage_time %></p>
+        <% end %>
+        <%= link_to "編集", edit_medicine_path(@medicine), class: "btn btn-primary" %>
+        <%= link_to "削除", medicine_path(@medicine), class: "btn btn-primary", data: { turbo_method: :delete, turbo_confirm: "本当に削除しますか？" } %>
+      </div>
+    </div>
+  </div>
+  <%# どの薬の詳細ページに飛ばしたいかをパスに引数で渡す必要がある。params[:id]の入った@medicineを引数として渡す %>
+  <%# 削除リンクの書き方はRails7では上記の様に記入しなくてはならなくなった %>
+</div>
